@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À Propos | SpencerCakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="logo">Spencer<span>Cakes</span></a>
+
+        <button class="menu-toggle" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Accueil</a></li>
+            <li>
+              <a href="apropos.html" class="nav__link active">À propos</a>
+            </li>
+            <li><a href="produits.html" class="nav__link">Nos Douceurs</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>Notre Histoire</h1>
+          <p>Une passion familiale au cœur de Bukavu.</p>
+        </div>
+      </section>
+
+      <section class="container" style="margin-bottom: 4rem">
+        <div class="split-layout">
+          <!-- COLONNE TEXTE -->
+          <div class="text-content">
+            <h2 class="section-title" style="text-align: left">
+              L'origine de SpencerCakes
+            </h2>
+            <p
+              class="section-subtitle"
+              style="text-align: left; margin-bottom: 1rem"
+            >
+              Fondée en 2020
+            </p>
+
+            <p style="margin-bottom: 1rem">
+              Notre pâtisserie est née d'un amour inconditionnel pour la
+              gourmandise. Tout a commencé avec Spencer, inspirée dès son plus
+              jeune âge par sa mère qui l'a initiée aux secrets de la cuisine
+              traditionnelle et moderne.
+            </p>
+            <p style="margin-bottom: 1rem">
+              Ce qui n'était qu'un passe-temps familial est devenu
+              <strong>SpencerCakes</strong> : une référence locale où chaque
+              création est une célébration du savoir-faire.
+            </p>
+
+            <div
+              class="service-card"
+              style="text-align: left; margin-top: 2rem"
+            >
+              <h3 style="font-size: 1.2rem">Notre Mission</h3>
+              <p>
+                Créer des pâtisseries d'exception à Bukavu en utilisant des
+                ingrédients frais et locaux. Nous croyons en la créativité et au
+                plaisir pur de chaque bouchée.
+              </p>
+            </div>
+          </div>
+
+          <!-- COLONNE IMAGE -->
+          <div class="image-content">
+            <img
+              src="./assets/images/cake.webp"
+              alt="La passion de la pâtisserie"
+              style="
+                border-radius: 12px;
+                box-shadow: var(--shadow);
+                height: 400px;
+                object-fit: cover;
+              "
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--white">Spencer<span>Cakes</span></a>
+          <p>La passion du goût depuis 2024.</p>
+        </div>
+        <div class="footer__contact">
+          <h3>Contact</h3>
+          <a href="mailto:spencercakes@gmail.com">spencercakes@gmail.com</a>
+          <a href="tel:+243971123265">+243 971 123 265</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 SpencerCakes. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | SpencerCakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="logo">Spencer<span>Cakes</span></a>
+
+        <button class="menu-toggle" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Accueil</a></li>
+            <li><a href="apropos.html" class="nav__link">À propos</a></li>
+            <li><a href="produits.html" class="nav__link">Nos Douceurs</a></li>
+            <li><a href="contact.html" class="nav__link active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>Contactez-nous</h1>
+          <p>Une commande spéciale ? Une question ?</p>
+        </div>
+      </section>
+
+      <section class="container" style="margin-bottom: 4rem">
+        <div class="split-layout">
+          <!-- INFO CONTACT -->
+          <div class="contact-info">
+            <h2 class="section-title" style="text-align: left">
+              Nos Coordonnées
+            </h2>
+            <p>
+              Nous sommes basés à Bukavu. N'hésitez pas à nous appeler pour vos
+              commandes d'anniversaire ou de mariage.
+            </p>
+
+            <ul style="margin-top: 2rem; font-size: 1.1rem; line-height: 2">
+              <li>
+                <strong>📍 Adresse :</strong> <br />Bukavu, RDC (Sur commande)
+              </li>
+              <li>
+                <strong>📞 Téléphone :</strong> <br />
+                <a
+                  href="tel:+243971123265"
+                  style="color: var(--color-text-light)"
+                  >+243 971 123 265</a
+                >
+              </li>
+              <li>
+                <strong>📧 Email :</strong> <br />
+                <a
+                  href="mailto:spencercakes@gmail.com"
+                  style="color: var(--color-text-light)"
+                  >spencercakes@gmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- FORMULAIRE -->
+          <div class="contact-form-wrapper">
+            <form
+              action="#"
+              method="post"
+              style="
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                box-shadow: var(--shadow);
+              "
+            >
+              <div style="margin-bottom: 1rem">
+                <label
+                  for="nom"
+                  style="
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    font-weight: 700;
+                  "
+                  >Nom</label
+                >
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  required
+                  style="
+                    width: 100%;
+                    padding: 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                  "
+                />
+              </div>
+              <div style="margin-bottom: 1rem">
+                <label
+                  for="email"
+                  style="
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    font-weight: 700;
+                  "
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  style="
+                    width: 100%;
+                    padding: 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                  "
+                />
+              </div>
+              <div style="margin-bottom: 1rem">
+                <label
+                  for="sujet"
+                  style="
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    font-weight: 700;
+                  "
+                  >Sujet</label
+                >
+                <input
+                  type="text"
+                  id="sujet"
+                  name="sujet"
+                  required
+                  style="
+                    width: 100%;
+                    padding: 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                  "
+                />
+              </div>
+              <div style="margin-bottom: 1.5rem">
+                <label
+                  for="message"
+                  style="
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    font-weight: 700;
+                  "
+                  >Message</label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  style="
+                    width: 100%;
+                    padding: 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                  "
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn--primary"
+                style="width: 100%"
+              >
+                Envoyer le message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--white">Spencer<span>Cakes</span></a>
+          <p>La passion du goût depuis 2024.</p>
+        </div>
+        <div class="footer__contact">
+          <h3>Contact</h3>
+          <a href="mailto:spencercakes@gmail.com">spencercakes@gmail.com</a>
+          <a href="tel:+243971123265">+243 971 123 265</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 SpencerCakes. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
